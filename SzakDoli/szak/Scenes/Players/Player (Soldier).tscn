@@ -911,6 +911,7 @@ shape = SubResource("RectangleShape2D_jvgx1")
 debug_color = Color(1, 0.0073951455, 0.07459927, 0.41960785)
 
 [node name="AttackHitBox_R" type="Area2D" parent="."]
+visibility_layer = 8
 
 [node name="attackhitboxr" type="CollisionShape2D" parent="AttackHitBox_R"]
 position = Vector2(13, 0)
@@ -919,6 +920,7 @@ disabled = true
 debug_color = Color(0.8635196, 0.35790402, 0.05573096, 0.41960785)
 
 [node name="AttackHitBox_L" type="Area2D" parent="."]
+visibility_layer = 8
 
 [node name="attackhitboxl" type="CollisionShape2D" parent="AttackHitBox_L"]
 position = Vector2(-15, 0)
