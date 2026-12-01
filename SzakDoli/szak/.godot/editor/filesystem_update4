@@ -2,7 +2,6 @@ res://Scenes/Levels/Street.tscn
 res://Scenes/TileSets/street.tres
 res://Scenes/TileSets/oriental_garden.tres
 res://Scenes/TileSets/military.tres
+res://Script/Player.cs
 res://Script/DummyHurtBox.cs
 res://Script/Main.cs
-res://Script/Player.cs
-res://Scenes/Enemies/TestDummy.tscn

@@ -7,6 +7,7 @@ public partial class Player : CharacterBody2D
 	private bool attackHitboxActive; 
 	private bool attackAnimationStarted;
 	private bool facingRight = true;
+	private bool hasHitThisAttack;
 	private FighterState fighterState = FighterState.Idle;
 	
 	private AnimationTree animationTree;
@@ -103,6 +104,7 @@ public partial class Player : CharacterBody2D
 		isAttacking = true;
 		attackAnimationStarted = false;
 		fighterState = FighterState.Attacking;
+		hasHitThisAttack = false;
 		
 		animationStateMachine.Travel(
 			facingRight ? "Attack_Right" : "Attack_Left");
@@ -132,5 +134,16 @@ public partial class Player : CharacterBody2D
 		{
 			AttackHitBoxLeft.SetDeferred("disabled", false);
 		}
+	}
+	
+	public bool TryHit()
+	{
+		if(hasHitThisAttack)
+		{
+			return false;
+		}
+		
+		hasHitThisAttack = true;
+		return true;				
 	}
 }
