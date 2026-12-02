@@ -1,9 +1,10 @@
-[gd_scene load_steps=7 format=4 uid="uid://dljoigvu253w1"]
+[gd_scene load_steps=8 format=4 uid="uid://dljoigvu253w1"]
 
 [ext_resource type="TileSet" uid="uid://b02epchacsrc4" path="res://Scenes/TileSets/street.tres" id="1_2fkbu"]
 [ext_resource type="Script" uid="uid://xjyywnbtxb70" path="res://Script/Main.cs" id="1_s6a08"]
 [ext_resource type="PackedScene" uid="uid://btkabd2nkekmo" path="res://Scenes/Players/Player (Soldier).tscn" id="2_nk3et"]
 [ext_resource type="PackedScene" uid="uid://b024ntbqt035k" path="res://Scenes/Enemies/TestDummy.tscn" id="3_s6a08"]
+[ext_resource type="PackedScene" uid="uid://dktgmvfdwlhil" path="res://Scenes/Players/Player (Lexi).tscn" id="4_vwlcr"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_35cbx"]
 size = Vector2(20, 157)
@@ -28,6 +29,9 @@ tile_set = ExtResource("1_2fkbu")
 
 [node name="Player(soldier)" parent="." instance=ExtResource("2_nk3et")]
 position = Vector2(37, 551)
+
+[node name="Player (Lexi)" parent="." instance=ExtResource("4_vwlcr")]
+position = Vector2(36, 519)
 
 [node name="TestDummy" parent="." instance=ExtResource("3_s6a08")]
 position = Vector2(60, 441)

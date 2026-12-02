@@ -1,7 +1,9 @@
-res://Scenes/Levels/Street.tscn
+res://Scenes/Players/Player (Lexi).tscn
 res://Scenes/TileSets/street.tres
 res://Scenes/TileSets/oriental_garden.tres
 res://Scenes/TileSets/military.tres
+res://Script/Main.cs
 res://Script/Player.cs
 res://Script/DummyHurtBox.cs
-res://Script/Main.cs
+res://Scenes/Players/Player (Soldier).tscn
+res://Scenes/Levels/Street.tscn

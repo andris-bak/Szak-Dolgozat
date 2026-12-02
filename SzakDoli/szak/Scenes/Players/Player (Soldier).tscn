@@ -280,7 +280,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_esl5r")
 }],
-"loop": false,
+"loop": true,
 "name": &"Attack (Right)",
 "speed": 10.0
 }, {
